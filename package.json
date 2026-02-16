@@ -1,0 +1,48 @@
+{
+  "name": "soundcloud-desktop",
+  "version": "1.0.0",
+  "description": "SoundCloud Desktop Client with Discord RPC",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-win": "electron-builder --win",
+    "build-mac": "electron-builder --mac",
+    "build-linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.soundcloud.desktop",
+    "productName": "SoundCloud Desktop",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png",
+      "category": "AudioVideo"
+    }
+  },
+  "keywords": [
+    "soundcloud",
+    "music",
+    "discord",
+    "rpc"
+  ],
+  "author": "SoundCloud Desktop",
+  "license": "MIT",
+  "dependencies": {
+    "discord-rpc": "^4.0.1",
+    "electron-store": "^8.1.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}
