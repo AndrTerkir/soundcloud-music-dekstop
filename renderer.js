@@ -15,7 +15,7 @@ const state = {
 // ================================
 // Note: SoundCloud требует регистрацию приложения на https://soundcloud.com/you/apps
 // Здесь используем mock данные для демонстрации
-const SOUNDCLOUD_CLIENT_ID = 'fhIjdLLaR9LHveVqPs0ceTZANcYvuWvj';
+const SOUNDCLOUD_CLIENT_ID = '1';
 
 // Mock trending tracks for demo
 const mockTracks = [
@@ -106,7 +106,7 @@ async function searchTracks(query) {
 }
 
 async function getTrendingTracks() {
-    if (!SOUNDCLOUD_CLIENT_ID || SOUNDCLOUD_CLIENT_ID === 'fhIjdLLaR9LHveVqPs0ceTZANcYvuWvj') {
+    if (!SOUNDCLOUD_CLIENT_ID || SOUNDCLOUD_CLIENT_ID === '1') {
         return mockTracks;
     }
 
