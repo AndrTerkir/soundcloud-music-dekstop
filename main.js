@@ -4,7 +4,7 @@ const DiscordRPC = require('discord-rpc');
 const Store = require('electron-store');
 
 const store = new Store();
-const clientId = '1473028791797289162'; // Замени на свой Discord Client ID
+const clientId = '1'; // Замени на свой Discord Client ID
 let mainWindow;
 let rpc;
 
