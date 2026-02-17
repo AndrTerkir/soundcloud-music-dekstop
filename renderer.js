@@ -77,7 +77,7 @@ const mockTracks = [
 
 // Real SoundCloud API functions (требует API ключ)
 async function searchTracks(query) {
-    if (!SOUNDCLOUD_CLIENT_ID || SOUNDCLOUD_CLIENT_ID === 'fhIjdLLaR9LHveVqPs0ceTZANcYvuWvj') {
+    if (!SOUNDCLOUD_CLIENT_ID || SOUNDCLOUD_CLIENT_ID === '1') {
         console.log('Using mock data - set your SoundCloud Client ID for real API access');
         return mockTracks.filter(track => 
             track.title.toLowerCase().includes(query.toLowerCase()) ||
